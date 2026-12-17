@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Playbank</title>
+<meta name="claude:search" content="A free pretend banking app for role play, props and jokes, with balances, accounts, transactions, a card and an investment chart that are all editable. People pick one of six original fictional bank styles and add their own photo, card art and background. It looks like a polished iPhone finance app and is clearly tagged Simulated.">
+<meta name="description" content="A free pretend bank for role play, props and jokes. No real money.">
+<meta name="theme-color" content="#f3f5f0">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Playbank">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header><button class="av" id="av" aria-label="Edit profile"></button><h1 id="bank"></h1><span class="sim">Simulated</span></header>
+  <main id="main"></main>
+  <div id="toast" role="status"></div>
+  <nav id="nav" aria-label="Main"></nav>
+</div>
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+<input type="file" id="file" accept="image/*" hidden>
+<input type="file" id="restore" accept="application/json,.json" hidden>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

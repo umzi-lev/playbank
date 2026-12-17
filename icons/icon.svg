@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Playbank">
+  <rect width="512" height="512" fill="#0f4a38"/>
+  <circle cx="256" cy="256" r="180" fill="#ffc83d"/>
+  <g fill="none" stroke="#0f3a2d" stroke-width="30" stroke-linecap="round">
+    <path d="M194 194v24"/>
+    <path d="M284 214a40 40 0 0 1 68 0"/>
+    <path d="M175.61 275.79A88 88 0 0 0 336.39 275.79"/>
+  </g>
+</svg>
